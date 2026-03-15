@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Academic Performance Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>Student Academic Performance Tracker</h1>
+<p>Track your grades and monitor your academic progress</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#tracker">Grade Tracker</a>
+<a href="#dashboard">Dashboard</a>
+</nav>
+
+<div class="container">
+
+<!-- HOME -->
+<section class="card" id="home">
+<h2>Welcome</h2>
+<p>
+This system helps students track their academic performance by allowing
+them to record grades and automatically compute averages.
+</p>
+</section>
+
+<!-- TRACKER -->
+<section class="card" id="tracker">
+
+<h2>Add Grades</h2>
+
+<input type="text" id="subject" placeholder="Subject">
+<input type="number" id="quiz" placeholder="Quiz Score">
+<input type="number" id="assignment" placeholder="Assignment Score">
+<input type="number" id="exam" placeholder="Exam Score">
+
+<button onclick="addGrade()">Add Grade</button>
+
+</section>
+
+<!-- DASHBOARD -->
+<section class="card" id="dashboard">
+
+<h2>Performance Dashboard</h2>
+
+<table>
+<thead>
+<tr>
+<th>Subject</th>
+<th>Quiz</th>
+<th>Assignment</th>
+<th>Exam</th>
+<th>Average</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="gradeTable"></tbody>
+
+</table>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
